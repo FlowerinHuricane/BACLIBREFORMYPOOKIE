@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#4f46e5">
+  <meta name="description" content="Un espace de préparation clair et personnalisé pour le Baccalauréat Libre marocain.">
+  <meta property="og:title" content="BAC Libre — From Zero to Success">
+  <meta property="og:description" content="Comprendre, s'entraîner et suivre ses progrès pour le BAC Libre.">
+  <title>BAC Libre — From Zero to Success</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div><div class="ambient ambient-three"></div>
+  <div id="splash" class="splash" aria-label="BAC Libre">
+    <div class="splash-mark">B</div><div class="splash-name">BAC Libre</div>
+    <p>From zero to success</p><div class="loading-track"><span></span></div>
+  </div>
+  <header class="topbar">
+    <button class="icon-button mobile-only" id="menu-toggle" aria-label="Ouvrir le menu">☰</button>
+    <a class="brand" href="#/"><span class="brand-mark">B</span><span><b>BAC Libre</b><small>From zero → success</small></span></a>
+    <label class="top-search"><span>⌕</span><input id="global-search" placeholder="Rechercher une leçon, un terme…" aria-label="Recherche globale"></label>
+    <button class="icon-button" id="theme-toggle" aria-label="Changer le thème">◐</button>
+  </header>
+  <div class="app-shell">
+    <div id="scrim" class="scrim"></div>
+    <aside class="sidebar" id="sidebar">
+      <div class="side-intro"><span class="eyebrow">ESPACE D'ÉTUDE</span><h3>Ton parcours</h3><p>Avance à ton rythme, une notion à la fois.</p></div>
+      <nav class="side-nav" aria-label="Navigation principale">
+        <a href="#/" data-route="home">⌂ <span>Accueil</span></a>
+        <a href="#/subjects" data-route="subjects">▦ <span>Matières</span></a>
+        <a href="#/plan" data-route="plan">◷ <span>Plan d'étude</span></a>
+        <a href="#/papers" data-route="papers">▤ <span>Annales du BAC</span></a>
+        <a href="#/glossary" data-route="glossary">✧ <span>Glossaire</span></a>
+        <a href="#/exam" data-route="exam">◎ <span>Méthode d'examen</span></a>
+        <a href="#/tutor" data-route="tutor">✳ <span>Tuteur IA</span><em class="soon">IA</em></a>
+      </nav>
+      <div class="side-section"><span class="eyebrow">MES MATIÈRES</span><div id="subject-nav" class="subject-nav"><p class="muted small">Les matières apparaîtront ici après leur ajout.</p></div></div>
+      <div class="sidebar-bottom"><p>Les progrès sont enregistrés dans ce navigateur uniquement.</p><button id="reset-progress" class="text-button">Réinitialiser ma progression</button></div>
+    </aside>
+    <main id="app" tabindex="-1"></main>
+  </div>
+  <nav class="mobile-tabs" aria-label="Navigation mobile">
+    <a href="#/">⌂<small>Accueil</small></a><a href="#/subjects">▦<small>Matières</small></a><a href="#/search">⌕<small>Recherche</small></a><a href="#/glossary">✧<small>Termes</small></a><button id="more-toggle">•••<small>Plus</small></button>
+  </nav>
+  <script src="data.js"></script>
+  <script src="modules/subject-template.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
